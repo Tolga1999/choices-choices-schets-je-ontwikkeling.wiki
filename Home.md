@@ -1,6 +1,6 @@
 ## Spinnenweb diagram
 
-## ik in een jaar
+## Ik in een jaar
 
 ## Tijdlijn
 
