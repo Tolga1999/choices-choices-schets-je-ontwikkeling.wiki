@@ -18,3 +18,8 @@ Een schatkaart als metafoor met daarin mijn obstakels en doel, full time werken 
 
 <img src="https://github.com/Tolga1999/choices-choices-schets-je-ontwikkeling/assets/112855878/9b9e5ef0-a1ac-4e9c-b653-6d47fcb7c8eb" width="40%">
 
+* :mag_right: [Analyseren](https://github.com/Tolga1999/choices-choices-schets-je-ontwikkeling/wiki/1.-Analyseren)
+
+* :clipboard: [Ontwerpen](https://github.com/Tolga1999/choices-choices-schets-je-ontwikkeling/wiki/2.-Ontwerpen)
+
+
